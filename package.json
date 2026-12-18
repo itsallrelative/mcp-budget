@@ -1,6 +1,6 @@
 {
   "name": "mcp-budget",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Audit MCP server configs for context-window token usage, bloated tool schemas, and duplicate tool names.",
   "type": "module",
   "bin": {
