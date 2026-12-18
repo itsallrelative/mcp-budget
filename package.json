@@ -1,0 +1,34 @@
+{
+  "name": "mcp-budget",
+  "version": "0.1.0",
+  "description": "Audit MCP server configs for context-window token usage, bloated tool schemas, and duplicate tool names.",
+  "type": "module",
+  "bin": {
+    "mcp-budget": "bin/mcp-budget.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tokens",
+    "context-window",
+    "cli",
+    "audit"
+  ],
+  "author": {
+    "name": "KC Dev Company",
+    "url": "https://kcdevcompany.com/"
+  },
+  "license": "MIT"
+}
